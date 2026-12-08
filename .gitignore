@@ -1,0 +1,53 @@
+# --- Unity generated folders (rebuilt automatically when the project opens) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Backup/
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# --- IDE / OS ---
+.vs/
+.vscode/
+.idea/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+Desktop.ini
+UpgradeLog*.htm
+
+# --- Unity Version Control (Plastic SCM) ---
+.plastic/
+ignore.conf
+
+# --- Builds and packages ---
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+sysinfo.txt
+
+# --- Paid Asset Store packages (licensed, not redistributable) ---
+/Assets/Synty/
+/Assets/Synty.meta
+/Assets/Layer Lab/
+/Assets/Layer Lab.meta
+/Assets/Hocker/
+/Assets/Hocker.meta
